@@ -1,3 +1,5 @@
+**Javascript Essentials Part-2'**
+
 ## JavaScript Concepts Learned
 
 ### Arrays
