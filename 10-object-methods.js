@@ -7,10 +7,10 @@ const  artifact = {
 
 
 
-const Keys = Object.keys(artifact)
+const Keys = Object.keys(artifact) 
 const Values = Object.values(artifact)
 const Entries = Object.entries(artifact)
-console.log(Entries)
+console.log("KEYS:",Keys, "Type of Keys" , typeof Keys)
 console.log(Values) 
 console.log(Entries) 
 
@@ -83,7 +83,7 @@ Object.defineProperty(secureArtifacts,"catalogId",{
     configurable:false // CAN'T Delete or add 
 })
 
-const Desc = Object.getOwnPropertyDescriptor(secureArtifacts,"name")
+const Desc = Object.getOwnPropertyDescriptor(secureArtifacts,"name")// check the detailed description of the Object
 
 console.log(Desc)
 // const DeemonSlyers = {}

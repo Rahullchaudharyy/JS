@@ -13,7 +13,7 @@ console.log(hero);
 
 // Two ways to acces the data of the objects : - 
 
-// first is using the .
+// first is using the . (Dot method)
 
 const HeroName = hero.name;
 const HeroLevel = hero.level;
@@ -41,7 +41,8 @@ const ranger = {
 }
 
 
-// Checck weather the name of the property exist in the current objects or not.
+// Checck weather the name of the property exist in the current objects or not. - It will give us the boolean value
+
 
 
 console.log("name" in ranger)

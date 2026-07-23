@@ -35,3 +35,7 @@ console.log(tempTrain)
 // Searching in the array 
 
 // Index , IndexOf , includes,find, findIndex
+
+
+console.log(typeof [])
+console.log(Array.IS)

@@ -13,3 +13,9 @@ console.log(1/0)
 console.log(Number.MAX_SAFE_INTEGER)
 console.log(Number.MIN_SAFE_INTEGER)
 console.log(Number.EPSILON)
+
+console.log(parseInt("3",3))
+
+
+console.log(0.1 + 0.2)
+console.log(0.1 + 0.2 === 0.30000000000000004)

@@ -88,7 +88,7 @@ console.log("Original Arrays: ",TicketNumbers)
 
 
 // forEach ke bare me ek cheej jo ki pta honi chahiye : - 
-// there is now way to break or stop to the forEach loop. 
+// there is no way to break or stop to the forEach loop. 
 
 
 

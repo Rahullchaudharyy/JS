@@ -23,8 +23,12 @@ const heroStats= {
 
 const inventory = ["Flame","Sword","Sheild"]
 
-console.log("inventory : ", inventory,"Type :", typeof inventory)
+console.log("inventory : ", inventory,"Type :", typeof inventory) 
 
+
+
+const uniequeRuneId = Symbol("rune_of_fire") ;
+console.log("SYM --",uniequeRuneId.toString(), "TYPE -- ", typeof uniequeRuneId)
 
 
 function NowOff (){
@@ -32,7 +36,15 @@ function NowOff (){
 }
 
 console.log("Type : " , typeof NowOff)
+// Objects are starting from here --
 
+let originalHP = 100;
+let cloneHP = originalHP;
+
+
+cloneHP = 40;
+console.log("Original HP : ",originalHP)
+console.log("Clone HP : ",cloneHP)
 
 const originalSword = {
     name:"Flame Sword",
@@ -40,9 +52,10 @@ const originalSword = {
     typeofSword : "Fire"
 }
 
+
 const cloneSword = originalSword;
 
-cloneSword.damage = 39999
+cloneSword.damage = 100
 
 
 console.log(originalSword) // Why the orignal sword got changed ? - reference
@@ -61,14 +74,14 @@ const orignalArmor ={
 
 // first way to copy  using the spread operator - this is the called the shallow copy 
 
-const copyArmor = {...orignalArmor}
+const copyArmor = {...orignalArmor} // nested object me kaam nahi krega , mtlb ki ab jo bhi changes honge - those changes will be in the copied object but if we try on the nested object it will change the original object as well
 
 copyArmor.deffence = 483893; // The original did'nt changed
 copyArmor.buff.fire = 500; // This was the nested object so when we changed in this as well the value changed kindly check in the 
 // console - how we will avoid ? 
 
 
-console.log("Original :",orignalArmor)
+console.log("Original Armor :",orignalArmor)
 
 
 
@@ -88,4 +101,10 @@ copyPotion.effects.heal = 8484848484
 
 console.log("Original Potion :",potionOriginal) // Woohooo !! Now orignal object has not changed - 
 
+
+
+
+
+// Deep copy - When we try to copy the object form the Deep nested object that is known as the Deep copy 
+// Shallow Copy - When we try to copy the object form the Top level only not the nested object ONLY At the first level.
 
