@@ -1,30 +1,62 @@
-const PrithviRaj = {
-    name:"PrithviRaj",
-    generation:"grandFather",
-    cookTraditionalDish(){
-        return `${this.name} cooks an ancient family Recipie`
-    }
+
+// Whenever any object inherit the properties like this from any othere object than
+// those properties and methods got into prototype in the object.
+
+
+const prithviraj = {
+    name: "Prithviraj",
+    generation: "grandfather",
+    cookTraditionalDish() {
+        return `${this.name} cooks an ancient family recipe`;
+    },
+};
+
+const raj = Object.create(prithviraj);
+raj.name = "raj";
+raj.generation = "father";
+raj.runBusiness = function () {
+    return `${this.name} runs the family business`;
+};
+console.log(raj);
+
+const ranbir = Object.create(raj);
+ranbir.name = "ranbir";
+ranbir.generation = "son";
+ranbir.makeFilm = function () {
+    return `${this.name} directs blockbustur movies`;
+};
+
+console.log(ranbir.makeFilm());
+console.log(ranbir.runBusiness());
+console.log(ranbir.cookTraditionalDish());
+
+// Array.prototype.last = function () {
+//   return this[this.length - 1];
+// };
+
+Array.prototype.hitesh = "rahul"
+
+
+Array.prototype.lastElem = function () {
+
+    return this[this.length - 1];
 }
 
-const raj = Object.create(PrithviRaj) // { }
 
+console.log([1, 2, 3].hitesh)
 
-
-console.log(raj.name)
-
-
-Array.prototype.mapTwo = function (){
-    for (let I = 0; I < this.length; I++) {
-        const element = this[I];
-        let FInalVal = element*2
-    }
-
-    return FInalVal
+String.prototype.upperCase = function () {
 
 }
 
+console.log([1, 2, 3].lastElem());
+console.log(["Ani", "hitesh", "Akash"].lastElem());
 
-console.log([5,2,3,4,5,6].mapTwo())
 
 
-[[23],23,56,34,["asd",[993]]]
+
+
+Array.prototype.mapTwo = function () {
+    this
+}
+
