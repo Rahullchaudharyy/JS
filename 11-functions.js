@@ -17,7 +17,7 @@ console.log(arguments)
 const argArray = Array.from(arguments) // CONVERTING THE ARRAY
 
 console.log(argArray)
-console.log("Is Arrya ? :",Array.isArray(arguments))
+console.log("Is Array ? :",Array.isArray(arguments))
 }
 
 
@@ -97,3 +97,16 @@ function NewlyMade (OneFunction){
 
 // LEANTH THE DIFFERENCE BETWWEN THE arrow and normal fucntion and IIFE 
 // Learn about the Higher Order Function - Impure & Pure Function
+
+
+function makeFunc() {
+  const name = "Mozilla";
+  console.log(`Outer Function - ${this.name}`)
+  function displayName() {
+    console.log(`Ragular Nested  Inner function - ${this.name}`);
+  }
+  return displayName;
+}
+
+const myFunc = makeFunc();
+myFunc();

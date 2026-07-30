@@ -1,1 +1,1 @@
-toSorted
+strict
