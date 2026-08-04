@@ -1,67 +1,67 @@
-// const promise = new Promise((res, rej) => {
-//     setTimeout(() => {
-//         res("rahulMcortex")
-//         rej(new Error("Access Denied !!"))
-//     }, 2000)
+const promise = new Promise((res, rej) => {
+    setTimeout(() => {
+        res("rahulMcortex")
+        rej(new Error("Access Denied !!"))
+    }, 2000)
 
-// })
+})
 
-// setTimeout(() => {
+setTimeout(() => {
 
-//     console.log(promise)
-// }, 3000)
-
-
-// promise.then((value) => {
-//     console.log("Value By the THEN", value)
-// }, (err) => {
-//     console.log("Error :", err)
-// })
+    console.log(promise)
+}, 3000)
 
 
-
-// // Another way of consuption of the promise
-
-// promise.then((DATA) => {
-
-//     const NewData = DATA.toUpperCase()
-
-//     return NewData
-// }).then((val) => {
-//     return val + ".com"
-// }).then(console.log)
+promise.then((value) => {
+    console.log("Value By the THEN", value)
+}, (err) => {
+    console.log("Error :", err)
+})
 
 
 
+// Another way of consuption of the promise
 
-// const turant = Promise.resolve("turant")
+promise.then((DATA) => {
 
+    const NewData = DATA.toUpperCase()
 
-// console.log(turant)
-
-// const AllPromise = Promise.any([
-//     Promise.resolve("Chai"),
-//     Promise.resolve("Code"),
-//     // Promise.reject("Error")
-// ])
-
-
-// AllPromise.then(console.log)
+    return NewData
+}).then((val) => {
+    return val + ".com"
+}).then(console.log)
 
 
-// const Hpromise = new Promise((res, rej) => {
-//     setTimeout(() => {
-//         res("MasterJii")
-//     }, 2000);
-// })
 
 
-// async function nice() {
-//     const result = await Hpromise
-//     console.log(result)
-// }
+const turant = Promise.resolve("turant")
 
-// nice()
+
+console.log(turant)
+
+const AllPromise = Promise.any([
+    Promise.resolve("Chai"),
+    Promise.resolve("Code"),
+    // Promise.reject("Error")
+])
+
+
+AllPromise.then(console.log)
+
+
+const Hpromise = new Promise((res, rej) => {
+    setTimeout(() => {
+        res("MasterJii")
+    }, 2000);
+})
+
+
+async function nice() {
+    const result = await Hpromise
+    console.log(result)
+}
+
+nice()
 
 
 
@@ -74,8 +74,8 @@ function boilWater(ms) {
             rej(new Error("MS Must be in the Number & greater then 0"))
         } else {
 
-            const myInterval =  setInterval(() => {
-               
+            const myInterval = setInterval(() => {
+
                 process.stdout.write(". ")
             }, 100);
 
@@ -85,7 +85,7 @@ function boilWater(ms) {
             setTimeout(() => {
 
                 clearInterval(myInterval)
-                
+
                 res("\n Water Boild Successfully !!")
             }, ms);
 
